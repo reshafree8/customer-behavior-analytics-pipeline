@@ -182,7 +182,7 @@ customer-behavior-analytics/
 
 # 👩‍💻 Author
 
-**Afreen Sultana**
+Afreen Sultana
 Data Analyst | DevOps Enthusiast
 SQL | Python | Power BI | PostgreSQL
 
